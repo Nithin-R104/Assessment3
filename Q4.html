@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> Q4 </title>
+
+<script>
+
+function calculateArea() {
+
+var rectLength = document.getElementById("length").value;
+var rectWidth = document.getElementById("width").value;
+
+var rectAreaInt = parseInt(rectLength)*parseInt(rectWidth);
+
+var rectLengthF = document.getElementById("lengthF").value;
+var rectWidthF = document.getElementById("widthF").value;
+
+var rectAreaFloat = parseFloat(rectLengthF)*parseFloat(rectWidthF);
+
+document.getElementById("result").innerHTML = "Area using Integers: " + rectAreaInt + "<br>Area using Floating: " + rectAreaFloat; 
+}
+
+</script>
+</head>
+
+<body>
+
+<h2> rectangle Area Calculator </h2>
+
+Length for Int: <input type="text" id="length"><br><br>
+Width for Int: <input type="text" id="width"><br><br>
+
+Length for Float: <input type="text" id="lengthF"><br><br>
+Width for Float: <input type="text" id="widthF"><br><br>
+
+<button onclick="calculateArea()">Calculate Area</button>
+
+<p id="result"></p>
+<p> Nithin Rajan 24BCE0928 </p>
+
+</body>
+</html>

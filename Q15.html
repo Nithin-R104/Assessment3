@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Q15</title>
+
+        <script>
+
+            function applyStyles() {
+
+                let text = document.getElementById("message");
+
+                let size = document.getElementById("size").value;
+                let color = document.getElementById("color").value;
+                let bg = document.getElementById("bg").value;
+
+                text.style.fontSize = size + "px";
+                text.style.color = color;
+                text.style.backgroundColor = bg;
+            }
+        
+        </script>
+
+    </head>
+
+    <body> 
+
+        <h2> Font Customization </h2>
+
+        <p id="message">This is a sample text</p>
+
+        <fieldset>
+            <legend>Controls</legend>
+
+            Font Size: <input type="range" id="size" min="10" max="50"><br><br>
+            Text color: <input type="color" id="color"><br><br>
+            Background Color: <input type="color" id="bg"><br><br>
+
+            <button onclick="applyStyles()">Apply</button>
+        </fieldset>
+        <p>Nithin Rajan 24BCE0928</p>
+    </body>
+</html>

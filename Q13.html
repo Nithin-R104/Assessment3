@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Q13</title>
+
+        <script>
+            function calculateTotal() {
+
+                let items = document.getElementsByName("product");
+
+                let total = 0;
+
+                for(let item of items) {
+                    if(item.checked) {
+                        total += parseInt(item.value);
+                    }
+                }
+
+                document.getElementById("result").innerHTML = "Total Price: " + total;
+            }
+        </script>
+    </head>
+
+    <body>
+
+        <h2>Product Form</h2>
+
+        <fieldset>
+            <legend>Electronics</legend>
+
+            <input type="checkbox" name="product" value="50000">Laptop<br>
+            <input type="checkbox" name="product" value="20000">Phone<br>
+            <input type="checkbox" name="product" value="450000">Personal Computer<br>
+        </fieldset>
+        <br>
+        
+        <fieldset>
+            <legend> Accessories </legend>
+
+            <input type="checkbox" name="product" value="1000">Necklace<br>
+            <input type="checkbox" name="product" value="350">Sunglasses<br>
+            <input type="checkbox" name="product" value="500">Charger<br>
+        </fieldset>
+        <br>
+        
+        <fieldset>
+            <legend> Anti-Virus </legend>
+
+            <input type="checkbox" name="product" value="4000">McAfee<br>
+            <input type="checkbox" name="product" value="3800">Norton<br>
+            <input type="checkbox" name="product" value="4000">SurfShark<br>
+        </fieldset>
+        <br>
+
+        <button onclick="calculateTotal()">Calcluate Price</button>
+        <p id="result"></p>
+        <p> Nithin Rajan 24BCE0928 </p> 
+    </body>
+</html>
+

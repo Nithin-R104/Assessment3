@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Q5</title>
+
+        <script>
+            function calc(op,btn) {
+
+                let form = btn.form;
+
+                let num1 = parseFloat(form.elements["num1"].value);
+                let num2 = parseFloat(form.elements["num2"].value);
+
+                let result;
+
+                switch(op) {
+                    case '+':
+                        result = num1 + num2;
+                        break;
+
+                    case '-':
+                        result = num1 - num2;
+                        break;
+                    
+                    case '*':
+                        result = num1 * num2;
+                        break;
+                    
+                    case '/':
+                        if(num2==0) {
+                            result = "Cannot divide by zero";
+                        }else {
+                            result=num1/num2;
+                        }
+                        break;
+                }
+
+                document.getElementById("result").innerHTML = result;
+            }
+        </script>
+    </head>
+
+    <body>
+        <h2>Simple Calculator</h2>
+
+        <form>
+            Number 1: <input type="number" name="num1"><br><br>
+            Number 2: <input type="number" name="num2"><br><br>
+
+            <button type="button" onclick="calc('+',this)">Add</button>
+            <button type="button" onclick="calc('-',this)">Subtract</button>
+            <button type="button" onclick="calc('*',this)">Multiply</button>
+            <button type="button" onclick="calc('/',this)">Divide</button>
+        </form>
+
+        <p>Nithin Rajan 24BCE0928 </p>
+
+        <h3 id="result"></h3>
+    </body>
+</html> 

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+</html>
+<head>
+    <title>Checkbox Count</title>
+
+    <script>
+        function countSubjects() {
+
+            let subjects = document.getElementsByName("sub");
+
+            let selected=[];
+            let count=0;
+
+            for(let i=0; i < subjects.length; i++) {
+                if(subjects[i].checked) {
+                    selected.push(subjects[i].value);
+                    count++;
+                }
+            }
+
+            document.getElementById("result").innerHTML = "Selected Count: " + count + "<br>" + "Subjects: " + selected.join(',');
+
+        }
+
+    </script>
+</head>
+
+<body>
+
+    <h3> Select Subjects </h3>
+
+    <input type="checkbox" name="sub" value="Math">Math<br>
+    <input type="checkbox" name="sub" value="Physics">Physics<br>
+    <input type="checkbox" name="sub" value="Chemistry">Chemistry<br>
+    <input type="checkbox" name="sub" value="Biology">Biology<br>
+
+    <button onclick="countSubjects()">Show Selection</button>
+
+    <p id="result"></p>
+    <p>Nithin Rajan 24BCE0928</p>
+</body>
+</html>

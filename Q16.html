@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Q16</title>
+`       
+        <style>
+            img {
+                width: 150px;
+                height: 150px;
+                position: absolute;
+                cursor: pointer;
+            }
+        </style>
+
+        <script>
+            let topIndex = 1;
+
+            function bringToFront(img) {
+                img.style.zIndex = ++topIndex;
+            }
+        </script>
+    </head>
+
+    <body>
+
+        <h2> Overlapping Images Nithin Rajan 24BCE0928</h2>
+
+        <img src="Tech.jpg" style="top: 100px; left:100px" onclick="bringToFront(this)">
+        <img src="Man.jpg" style="top: 150px; left:150px" onclick="bringToFront(this)">
+        <img src="police.jpeg" style="top: 200px; left:200px" onclick="bringToFront(this)">
+    </body>
+</html>

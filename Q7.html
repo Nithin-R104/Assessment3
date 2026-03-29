@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Printing N numbers</title>
+
+        <script>
+            function printNumbs() {
+                let n = parseInt(document.getElementById("num").value);
+                let i=1;
+                let res = "";
+
+                while(i<=n){
+                    res += i + " ";
+                    i++;
+                }
+
+                document.getElementById("result").innerHTML = res;
+            }
+        </script>
+    </head>
+
+    <body>
+        Enter N : <input type="text" id="num"><br><br>
+        <button onclick="printNumbs()">Print</button>
+
+        <p id="result"></p>
+        <p>Nithin Rajan 24BCE0928</p>
+    </body>
+</html>

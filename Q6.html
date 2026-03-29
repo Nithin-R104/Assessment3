@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Q6</title>
+
+        <style>
+            body {
+                font-family: Arial;
+                text-align: center;
+            }
+
+            table {
+                margin: auto;
+                border-collapse: collapse;
+                width: 60%;
+            }
+
+            th, td {
+                border: 1px;
+                padding: 10px;
+            }
+
+            button {
+                padding: 10px 20px;
+                margin: 10px;
+            }
+         </style>   
+
+        <script>
+
+            let students = [];
+
+            function Student(name,age,course) {
+                this.name = name;
+                this.age = age;
+                this.course = course;
+
+                this.getData = function() {
+                    return this.name + " | " + this.age + " | " + this.course;
+                };
+            }
+
+            function addStudent(btn) {
+
+                let form = btn.form;
+
+                let name = form.elements["name"].value;
+                let age = form.elements["age"].value;
+                let course = form.elements["course"].value;
+
+                let s = new Student(name,age,course);
+
+                students.push(s);
+
+                displayStudents();
+
+                form.reset();
+                form.elements["name"].focus();
+            }
+
+            function displayStudents() {
+
+                let table = "<tr> <th>Name</th> <th>Age</th> <th>Course</th> </tr>";
+
+                for(let i=0;i<students.length;i++) {
+                    table += "<tr>";
+                    table += "<td>" + students[i].name + "</td>";
+                    table += "<td>" + students[i].age + "</td>";
+                    table += "<td>" + students[i].course + "</td>";
+                    table += "</tr>";
+                }
+
+                document.getElementById("result").innerHTML = table;
+            }
+
+        </script>
+    </head>
+
+    <body>
+
+        <h1> Student Information System </h1>
+
+        <form> 
+            Name: <input type="text" name="name"><br><br>
+            Age: <input type="text" name="age"><br><br>
+            Course: <input type="text" name="course"><br><br>
+
+            <button type="button" onclick="addStudent(this)">Add Student</button>
+        </form>
+
+        <br>
+
+        <table id="result"></table>
+        <p> Nithin Rajan 24BCE0928 </p>
+    </body>
+</html>

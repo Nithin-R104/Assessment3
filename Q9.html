@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Q9 </title>
+         
+        <script>
+            function showColor() {
+
+                let colors = document.getElementsByName("color");
+
+                let selected = "";
+
+                for(let i=0; i<colors.length; i++) {
+
+                    if(colors[i].checked){
+                        selected = colors[i].value;
+                    }
+                }
+
+                document.getElementById("result").innerHTML = selected;
+            }
+        </script>
+    </head>
+
+    <body>
+        <h3> Select a color </h3>
+
+        <input type="radio" name="color" value="Red">Red<br>
+        <input type="radio" name="color" value="Green">Green<br>
+        <input type="radio" name="color" value="Blue">Blue<br>
+
+        <button onclick="showColor()">Show Color</button>
+        <p id="result"></p>
+        <p>Nithin Rajan 24BCE0928</p>
+    </body>
+</html>

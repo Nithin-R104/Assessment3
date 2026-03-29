@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Q3</title>
+
+        <script>
+            function emailID(btn) {
+                let form = btn.form;
+
+                let fname = form.elements["fname"].value;
+                let lname = form.elements["lname"].value;
+
+                let email = fname + "." + lname + "@park.edu";
+
+                document.getElementById("result").innerHTML = email;
+                form.reset();
+                form.elements["fname"].focus();
+            }
+        </script>
+    </head>
+
+    <body>
+
+        <h2> Email id generator </h2>
+
+        <form>
+            FirstName: <input type="text" name="fname"><br><br>
+            LastName: <input type="text" name="lname"><br><br>
+
+            <button type="button" onclick="emailID(this)">Press!!</button>
+        </form>
+
+        <h3 id="result"></h3>
+        <p>Nithin Rajan 24BCE0928</p>
+    </body>
+</html>
+            
